@@ -14,6 +14,13 @@
     "excerpt": "12월 4일은 '검은 금요일'이었다. WSJ가 보도한 오픈AI 연환산 매출 2개월 정체($50B, 내부 전망 20% 미달)가 트리거가 되어 코스피 -5.01%(5,241.55)·코스닥 -5.92%..."
   },
   {
+    "filename": "2026-12-05-ai-briefing.md",
+    "date": "2026-12-05 06:00",
+    "category": "briefing",
+    "title": "AI 전문 브리핑 2026년 12월 5일 — LLM이 감춰진 암호학의 비밀을 스스로 파헤치기 시작한 날",
+    "excerpt": "- NSA가 타원곡선 암호(ECC) 보안 공시를 냈고, 배경에 'LLM이 재발견했다'는 해석이 지배적입니다. Curve25519이 디폴트였던 Chrome·Firefox·Signal·WhatsApp 세계 전체에..."
+  },
+  {
     "filename": "2026-12-03-news-rank-summary-0000.md",
     "date": "2026-12-03",
     "category": "other",
