@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "딥 리서치 — 내기 1,670억 달러의 시대: JP모건이 측정한 베팅의 사회 비용과 '투자보다 베팅' 세대 그리고 12월 14일 뉴욕 청문이 여는 예측시장 규제 전쟁"
+title: "딥 리서치 — 내기 1670억 달러의 시대: JP모건이 측정한 베팅의 사회 비용과 '투자보다 베팅' 세대 그리고 12월 14일 뉴욕 청문이 여는 예측시장 규제 전쟁"
 date: 2026-12-14
 categories: [research, deep-dive]
 tags: [research, deep-dive, 스포츠베팅, 예측시장, 칼시, 폴리마켓, CFTC, JP모건, GenZ, 리테일, 마사회, 경마, Coinbase, Robinhood, 규제]
