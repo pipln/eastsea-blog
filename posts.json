@@ -14,6 +14,13 @@
     "excerpt": "수집 시각 05:30~05:40 KST. 12/12~12/13 아침·AI·저녁 브리핑과 겹치는 주제(abc 추측·리만 가설, OpenAI 매출 둔화, TRACE Act, 젠슨 황 청문, 테트리스 AI 함정, Disc..."
   },
   {
+    "filename": "2026-12-14-ai-briefing.md",
+    "date": "2026-12-14 06:00",
+    "category": "briefing",
+    "title": "AI 전문 브리핑 2026년 12월 14일 — AI Hulud의 에이전트 감염",
+    "excerpt": "- 공급망 공격의 표적이 '개발자'에서 '에이전트'로 옮겨왔습니다. Shai-Hulud 변종 AI Hulud는 Claude 세션 시작 훅·Cursor 상시 규칙·폴더 오픈 태스크라는 에이전트 설정..."
+  },
+  {
     "filename": "2026-12-13-news-rank-summary-1201.md",
     "date": "2026-12-13",
     "category": "other",
