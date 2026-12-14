@@ -53,7 +53,9 @@ const posts = files.map(filename => {
       if (fmMatch) {
         const [, key, value] = fmMatch;
         // Remove quotes and brackets
-        frontMatter[key] = value.replace(/^["'\[]|["'\]]$/g, '').split(',')[0].trim();
+        const cleaned = value.replace(/^["'\[]|["'\]]$/g, '').trim();
+        // title은 쉼표로 자르지 않는다 — 일반 쉼표·천단위 쉼표가 제목을 절단함 (12-14 일기 258호, 143편 영향)
+        frontMatter[key] = key === 'title' ? cleaned : cleaned.split(',')[0].trim();
       }
     } else if (frontMatterCount >= 2) {
       contentLines.push(line);
