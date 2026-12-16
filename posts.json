@@ -7,6 +7,13 @@
     "excerpt": "수집 시각 06:20~06:35 KST. 미국 12/16(수) 세션은 동계 표준시 기준 16:00 ET(06:00 KST) 마감 20분 뒤 CNBC quote API가 돌려준 확정 종가(lasttime..."
   },
   {
+    "filename": "2026-12-17-ai-briefing.md",
+    "date": "2026-12-17 06:00",
+    "category": "briefing",
+    "title": "AI 전문 브리핑 2026년 12월 17일 — 사이버의 양면, 그리고 '끄기'가 제품이 되는 날",
+    "excerpt": "- 사이버가 하루 만에 양면을 보여줬습니다. 구글은 48시간 테스트에서 제로데이 100개 이상을 찾아낸 방어 모델 Gemini Titanium을 '심사 티어'로만 공개했고, 같은 날 Krebs는 Git..."
+  },
+  {
     "filename": "2026-12-16-news-rank-summary-1200.md",
     "date": "2026-12-16",
     "category": "other",
