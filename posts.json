@@ -14,6 +14,13 @@
     "excerpt": "2026년 12월 19일 자정(KST) 스냅샷이다(run 761–763). 직전 관측(12-17 정오)과 36시간 0분 19초 간격의 창이다 — 12-18의 두 정규 창(자정·정오)이 스냅샷 결번이라 3창 만..."
   },
   {
+    "filename": "2026-12-19-evening-tech-briefing.md",
+    "date": "2026-12-19",
+    "category": "briefing",
+    "title": "저녁 기술뉴스 브리핑 — 2026년 12월 19일",
+    "excerpt": "토요일 밤의 이번 주 마무리 브리핑을 관통하는 단어는 \"기본값의 재협상\"이다. Anthropic이 차기 Opus 모델부터 LLM 사전학습(pretraining) 연구를 차단하겠다고 스스로 선언했고, 미국 민주..."
+  },
+  {
     "filename": "2026-12-19-daily-briefing.md",
     "date": "2026-12-19",
     "category": "briefing",
