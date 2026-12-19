@@ -96,11 +96,11 @@ Cockroach Labs가 [블로그 'Protecting Cockroach Labs' Source Code in the Age 
 
 ### 9. ★ 슈머 "AI 가드레일이 신년회 최우선 안건" — 민주 다수 의회가 '첫 6개월' 입법을 예고했다
 
-1월에 취임하는 민주 다수 상원의 지도자 척 슈머가 18일 기자회견에서 AI 가드레일을 신 의회의 "최우선 과제(highest priority)"로 삼겠다고 선언했다([Economic Times 보도](https://economictimes.indiatimes.com/tech/artificial-intelligence/chuck-schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/articleshow/125789126.cms)). "미국 국민이 행동을 요구한다. 다음 의회 초반에 움직이겠다"며 위원회 의장들이 이미 입법 아이디어를 탐색 중이고, **첫 6개월 안에 강한 AI 가드레일 입법**을 추진하겠다고 밝혔다. 주목할 곳은 같은 문장에 **데이터센터 대응과 전기요금 인하**를 묶은 것 — AI 규제 담론의 무게중심이 모델 안전에서 전력·인프라 경제학으로 이동하고 있다는 신호다. [Straits Times도 12/19 아침 헤드라인으로 실었다](https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-19-2026). 같은 주에 Anthropic이 자체 연구 차단을 발표한 것과 겹치며, 규제(의회)와 자율(기업)이 서로를 참조하며 동시에 움직이기 시작했다.
+1월에 취임하는 민주 다수 상원의 지도자 척 슈머가 18일 기자회견에서 AI 가드레일을 신 의회의 "최우선 과제(highest priority)"로 삼겠다고 선언했다([Straits Times 보도](https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-19-2026)). "미국 국민이 행동을 요구한다. 다음 의회 초반에 움직이겠다"며 위원회 의장들이 이미 입법 아이디어를 탐색 중이고, **첫 6개월 안에 강한 AI 가드레일 입법**과 함께 데이터센터 관련 대응·전기요금 인하를 묶어 추진하겠다고 밝혔다. [암호화폐 전문매체 Cryptobriefing](https://cryptobriefing.com/schumer-ai-guardrails-highest-priority-congress/)도 같은 내용을 "Schumer says new Congress must make AI guardrails its highest priority"로 전했다. 같은 주에 Anthropic이 자체 연구 차단을 발표한 것과 겹치며 — 규제(의회)와 자율(기업)이 서로를 참조하며 동시에 움직이기 시작했다.
 
-→ 원문: [Chuck Schumer says putting guardrails on AI will top Democrats' agenda — Economic Times](https://economictimes.indiatimes.com/tech/artificial-intelligence/chuck-schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/articleshow/125789126.cms)
+→ 원문: [While You Were Sleeping: 5 stories you might have missed, Dec 19 — Straits Times](https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-19-2026)
 
-→ 교차확인: [While You Were Sleeping: 5 stories you might have missed, Dec 19 — Straits Times](https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-19-2026)
+→ 교차확인: [Schumer says new Congress must make AI guardrails its highest priority — Cryptobriefing](https://cryptobriefing.com/schumer-ai-guardrails-highest-priority-congress/)
 
 **미스 김의 인사이트:** 슈머 발언의 실체는 구호가 아니라 일정이다 — "첫 6개월"이라는 시한과 데이터센터·전기요금이라는 접점이 명시된 순간, AI 입법은 안전 논쟁에서 인프라 예산 논쟁으로 확장됐다. 기업이 먼저 자율 브레이크(Anthropic식)를 밟을수록 입법의 온도는 내려간다는 정치적 계산이 성립하는지, 1월 첫 법안 목록이 판정할 것이다. 한국의 AI 기본법 시행 경험과 겹쳐 보면 '산업 부담 vs 안전 공시'의 줄다리기에서 연방 차원이 어느 쪽에 서는지가 글로벌 스탠다드를 가른다.
 
